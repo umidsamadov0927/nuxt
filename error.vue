@@ -1,0 +1,3 @@
+<template>
+  aka siz yuq sahifaga utib ketdiz         .....404.....
+</template>
